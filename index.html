@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cake Heaven Lahore | Custom Cakes & Desserts</title>
+  <meta name="description" content="Custom cakes for every occasion in Lahore. Freshly baked with love. Order 1 day in advance via WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --choco: #3b1f14;
+      --choco-soft: #5c3424;
+      --pink: #e64978;
+      --pink-dark: #c9325f;
+      --pink-light: #fff0f4;
+      --cream: #fff8f2;
+      --white: #ffffff;
+      --border: #f1dce2;
+      --text: #2d1a12;
+      --muted: #6e554a;
+      --wa: #25d366;
+      --wa-dark: #1da851;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 248, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2px solid var(--pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .brand-text {
+      font-family: 'Pacifico', cursive;
+      font-size: 1.4rem;
+      color: var(--choco);
+      line-height: 1;
+    }
+
+    .brand-text span {
+      color: var(--pink);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--choco);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--pink);
+    }
+
+    .btn-nav {
+      background: var(--pink);
+      color: var(--white) !important;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .btn-nav:hover {
+      background: var(--pink-dark);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 56px 20px 44px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--pink-light);
+      color: var(--pink-dark);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+      line-height: 1.15;
+      color: var(--choco);
+      margin-bottom: 14px;
+    }
+
+    .hero h1 .script {
+      font-family: 'Pacifico', cursive;
+      color: var(--pink);
+      font-weight: 400;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--pink);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(230, 73, 120, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--pink-dark);
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
+    }
+
+    .btn-wa:hover {
+      background: var(--wa-dark);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--choco);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--pink);
+      color: var(--pink);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--choco-soft);
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #fff0f4 0%, #ffe0ea 100%);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 32px 26px;
+      text-align: center;
+      box-shadow: 0 20px 45px rgba(59, 31, 20, 0.08);
+    }
+
+    .cake-emoji {
+      font-size: 4.5rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .hero-card h2 {
+      font-family: 'Pacifico', cursive;
+      font-size: 1.9rem;
+      color: var(--choco);
+      font-weight: 400;
+      margin-bottom: 4px;
+    }
+
+    .hero-card .sub {
+      color: var(--pink-dark);
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .info-pills {
+      display: grid;
+      gap: 10px;
+      text-align: left;
+    }
+
+    .info-pill {
+      background: var(--white);
+      padding: 12px 14px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+    }
+
+    .info-pill strong {
+      color: var(--choco);
+    }
+
+    .info-pill span {
+      color: var(--pink-dark);
+      font-weight: 700;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 52px 20px;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-head .eyebrow {
+      color: var(--pink);
+      font-weight: 800;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      color: var(--choco);
+      margin-top: 6px;
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(59, 31, 20, 0.08);
+    }
+
+    .card .tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--pink-light);
+      color: var(--pink-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      color: var(--choco);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-top: 1px dashed var(--border);
+      padding-top: 14px;
+      margin-bottom: 16px;
+    }
+
+    .price {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--choco);
+    }
+
+    .unit {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .note-box {
+      margin-top: 22px;
+      background: var(--pink-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      text-align: center;
+      font-size: 0.93rem;
+      color: var(--choco-soft);
+      font-weight: 600;
+    }
+
+    /* Order Form */
+    .order-wrap {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: 26px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1fr 0.85fr;
+      gap: 32px;
+      box-shadow: 0 18px 40px rgba(59, 31, 20, 0.06);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--choco);
+      margin-bottom: 6px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fffcfa;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--pink);
+      background: var(--white);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .summary-box {
+      background: var(--cream);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .summary-box h3 {
+      color: var(--choco);
+      margin-bottom: 14px;
+      font-size: 1.2rem;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      padding: 14px 0 6px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--choco);
+    }
+
+    .summary-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--choco);
+      color: #f9ebe4;
+      padding: 36px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    footer a {
+      color: #ff9eb9;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .order-wrap {
+        grid-template-columns: 1fr;
+      }
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+      nav a:not(.btn-nav) {
+        display: none;
+      }
+      .order-wrap {
+        padding: 22px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <div class="brand-icon">🎂</div>
+        <div class="brand-text">Cake <span>Heaven</span></div>
+      </a>
+      <nav>
+        <a href="#menu">Menu & Prices</a>
+        <a href="#order">Order Form</a>
+        <a href="https://instagram.com/cakeheaven.lhr" target="_blank" rel="noopener">@cakeheaven.lhr</a>
+        <a href="#order" class="btn-nav">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="badge">📍 Lahore • Freshly Baked with Love</div>
+        <h1>Custom Cakes for <span class="script">Every Occasion</span></h1>
+        <p>Birthdays, anniversaries, Mother's Day, Father's Day, or any design you send us—any flavor you like, freshly baked to order in Lahore.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-primary">Order on WhatsApp</a>
+          <a href="#menu" class="btn btn-outline">View Prices</a>
+        </div>
+        <div class="hero-meta">
+          <span>📅 Order 1 Day in Advance</span>
+          <span>🎨 Any Custom Picture/Design</span>
+          <span>🚚 Delivery Available in Lahore</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="cake-emoji">🍰</span>
+        <h2>Cake Heaven</h2>
+        <div class="sub">Homemade Cakes & More</div>
+        <div class="info-pills">
+          <div class="info-pill">
+            <strong>Customized Cake</strong>
+            <span>Rs. 2,500 / lb</span>
+          </div>
+          <div class="info-pill">
+            <strong>Fresh Cream (2 lb)</strong>
+            <span>Rs. 2,000</span>
+          </div>
+          <div class="info-pill">
+            <strong>Chocolate Cake</strong>
+            <span>Rs. 2,500</span>
+          </div>
+          <div class="info-pill">
+            <strong>WhatsApp</strong>
+            <span>+92 321 5183961</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="section-head">
+        <div class="eyebrow">Our Menu</div>
+        <h2>Simple & Transparent Pricing</h2>
+        <p>Choose your favorite cake below and click "Order This" to auto-fill the WhatsApp order form.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="card">
+          <div>
+            <span class="tag">Most Popular</span>
+            <h3>Customized Cake</h3>
+            <p>Send us any reference picture or theme! Available in your choice of flavor for birthdays, anniversaries, and special events.</p>
+          </div>
+          <div>
+            <div class="price-row">
+              <div class="price">Rs. 2,500</div>
+              <div class="unit">per pound</div>
+            </div>
+            <button class="btn btn-outline" style="width:100%" onclick="selectCake('Customized Cake', 2500)">Order This Cake</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Best Value</span>
+            <h3>Fresh Cream Cake (2 Pound)</h3>
+            <p>Light, fluffy, and freshly whipped cream cake—perfect for family gatherings and celebrations.</p>
+          </div>
+          <div>
+            <div class="price-row">
+              <div class="price">Rs. 2,000</div>
+              <div class="unit">2 pound cake</div>
+            </div>
+            <button class="btn btn-outline" style="width:100%" onclick="selectCake('Fresh Cream Cake (2 Pound)', 2000)">Order This Cake</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Classic Favorite</span>
+            <h3>Normal Chocolate Cake</h3>
+            <p>Rich, moist chocolate sponge frosted to perfection. Add extra toppings or custom notes on WhatsApp.</p>
+          </div>
+          <div>
+            <div class="price-row">
+              <div class="price">Rs. 2,500</div>
+              <div class="unit">per cake</div>
+            </div>
+            <button class="btn btn-outline" style="width:100%" onclick="selectCake('Normal Chocolate Cake', 2500)">Order This Cake</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-box">
+        ℹ️ <strong>Please Note:</strong> Extra toppings and delivery charges are separate. Kindly place your order at least <strong>1 day in advance</strong>.
+      </div>
+    </section>
+
+    <section id="order">
+      <div class="section-head">
+        <div class="eyebrow">Easy Ordering</div>
+        <h2>Send Your Order to WhatsApp</h2>
+        <p>Fill in your cake details below. Clicking the button will open WhatsApp with your complete order ready to send to <strong>+92 321 5183961</strong>.</p>
+      </div>
+
+      <div class="order-wrap">
+        <form id="orderForm" onsubmit="sendToWhatsApp(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="customerName">Your Name *</label>
+              <input type="text" id="customerName" placeholder="e.g., Ayesha Khan" required />
+            </div>
+            <div class="form-group">
+              <label for="customerPhone">Phone / WhatsApp Number *</label>
+              <input type="tel" id="customerPhone" placeholder="e.g., 0300-1234567" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cakeType">Select Cake *</label>
+              <select id="cakeType" onchange="updateEstimate()">
+                <option value="Customized Cake" data-price="2500" data-perlb="true">Customized Cake — Rs. 2,500 / lb</option>
+                <option value="Fresh Cream Cake (2 Pound)" data-price="2000" data-perlb="false">Fresh Cream Cake (2 Pound) — Rs. 2,000</option>
+                <option value="Normal Chocolate Cake" data-price="2500" data-perlb="false">Normal Chocolate Cake — Rs. 2,500</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="weight">Weight / Quantity (lb)</label>
+              <select id="weight" onchange="updateEstimate()">
+                <option value="1">1 Pound</option>
+                <option value="2" selected>2 Pounds</option>
+                <option value="3">3 Pounds</option>
+                <option value="4">4 Pounds</option>
+                <option value="5">5 Pounds</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="flavor">Preferred Flavor *</label>
+              <input type="text" id="flavor" placeholder="e.g., Chocolate Fudge, Vanilla, Red Velvet" required />
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Delivery / Pickup Date *</label>
+              <input type="date" id="eventDate" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="messageOnCake">Message on Cake & Occasion</label>
+            <input type="text" id="messageOnCake" placeholder="e.g., Happy Birthday Rafia!" />
+          </div>
+
+          <div class="form-group">
+            <label for="address">Lahore Delivery Area / Address *</label>
+            <input type="text" id="address" placeholder="e.g., DHA Phase 5, Gulberg, Model Town, Johar Town..." required />
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Design Notes (If you have a reference photo, share it in WhatsApp chat)</label>
+            <textarea id="notes" rows="3" placeholder="Color theme, toppings, bow/floral design, etc."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-wa" style="width:100%; font-size:1.05rem;">
+            💬 Send Order on WhatsApp
+          </button>
+        </form>
+
+        <div class="summary-box">
+          <div>
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+              <span>Selected Cake</span>
+              <strong id="sumCake">Customized Cake</strong>
+            </div>
+            <div class="summary-line">
+              <span>Weight / Qty</span>
+              <strong id="sumWeight">2 lb</strong>
+            </div>
+            <div class="summary-line">
+              <span>Toppings & Delivery</span>
+              <strong>Separate</strong>
+            </div>
+            <div class="summary-total">
+              <span>Estimated Cake Price</span>
+              <span id="sumTotal">Rs. 5,000</span>
+            </div>
+            <p class="summary-note">Final price including custom toppings and delivery charges will be confirmed on WhatsApp. Please order 1 day in advance.</p>
+          </div>
+
+          <div>
+            <a href="https://wa.me/923215183961" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%; margin-bottom:10px;">
+              Direct Chat: +92 321 5183961
+            </a>
+            <a href="https://instagram.com/cakeheaven.lhr" target="_blank" rel="noopener" class="btn btn-outline" style="width:100%;">
+              Instagram: @cakeheaven.lhr
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div>
+        <strong>Cake Heaven Lahore</strong> — Custom Cakes for Every Occasion • Freshly Baked with Love
+      </div>
+      <div>
+        <a href="https://instagram.com/cakeheaven.lhr" target="_blank" rel="noopener">@cakeheaven.lhr</a>
+        &nbsp;•&nbsp;
+        <a href="https://wa.me/923215183961" target="_blank" rel="noopener">WhatsApp: +92 321 5183961</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "923215183961";
+
+    // Set default date to tomorrow (1 day in advance)
+    (function setDefaultDate() {
+      const dateInput = document.getElementById("eventDate");
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const yyyy = tomorrow.getFullYear();
+      const mm = String(tomorrow.getMonth() + 1).padStart(2, "0");
+      const dd = String(tomorrow.getDate()).padStart(2, "0");
+      dateInput.value = `${yyyy}-${mm}-${dd}`;
+      dateInput.min = `${yyyy}-${mm}-${dd}`;
+    })();
+
+    function selectCake(name, price) {
+      const select = document.getElementById("cakeType");
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === name) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      updateEstimate();
+      document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function updateEstimate() {
+      const select = document.getElementById("cakeType");
+      const option = select.options[select.selectedIndex];
+      const name = option.value;
+      const basePrice = Number(option.getAttribute("data-price"));
+      const isPerLb = option.getAttribute("data-perlb") === "true";
+      const weightSelect = document.getElementById("weight");
+      const weight = Number(weightSelect.value);
+
+      let total = basePrice;
+      if (isPerLb) {
+        total = basePrice * weight;
+        weightSelect.disabled = false;
+        document.getElementById("sumWeight").textContent = weight + (weight === 1 ? " lb" : " lbs");
+      } else {
+        weightSelect.disabled = true;
+        document.getElementById("sumWeight").textContent = name.includes("2 Pound") ? "2 lbs (Fixed)" : "1 Cake";
+      }
+
+      document.getElementById("sumCake").textContent = name;
+      document.getElementById("sumTotal").textContent = "Rs. " + total.toLocaleString();
+    }
+
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+
+      const customerName = document.getElementById("customerName").value.trim();
+      const customerPhone = document.getElementById("customerPhone").value.trim();
+      const cakeType = document.getElementById("cakeType").value;
+      const weightText = document.getElementById("sumWeight").textContent;
+      const flavor = document.getElementById("flavor").value.trim();
+      const eventDate = document.getElementById("eventDate").value;
+      const messageOnCake = document.getElementById("messageOnCake").value.trim() || "None";
+      const address = document.getElementById("address").value.trim();
+      const notes = document.getElementById("notes").value.trim() || "None";
+      const estimate = document.getElementById("sumTotal").textContent;
+
+      const text =
+        `Hello Cake Heaven! I would like to place an order:\n\n` +
+        `*Name:* ${customerName}\n` +
+        `*Phone:* ${customerPhone}\n` +
+        `*Cake:* ${cakeType}\n` +
+        `*Weight/Qty:* ${weightText}\n` +
+        `*Flavor:* ${flavor}\n` +
+        `*Date Needed:* ${eventDate}\n` +
+        `*Message on Cake:* ${messageOnCake}\n` +
+        `*Lahore Area/Address:* ${address}\n` +
+        `*Design Notes:* ${notes}\n` +
+        `*Estimated Cake Price:* ${estimate} (Toppings & delivery separate)`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank");
+    }
+
+    updateEstimate();
+  </script>
+</body>
+</html>
